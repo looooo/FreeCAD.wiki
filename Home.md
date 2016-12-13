@@ -1,1 +1,1 @@
-Welcome to the FreeCAD wiki!
+Welcome to the genericSolver wiki!
