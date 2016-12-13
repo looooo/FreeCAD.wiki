@@ -15,14 +15,21 @@ fenics one and which also provides the ability to compile FreeCAD.
 The following description is a quick and dirty setup for the mentioned docker image.
 If it does not work for you, please let us know.
 
-### Starting to setup a fenics docker image
+### Setup a fenics docker image
 ...
 ### Writing own docker file
 ...
-### Writing own docker run script
+### Writing own docker run script 
+(maybe this could be achieved by using the `fenicsproject` script)
 ...
 ### Setting permissions correctly
 ...
+### Compiling FreeCAD
+
+For compiling FreeCAD on various platforms please read the help
+http://www.freecadweb.org/wiki/index.php?title=Online_Help_Toc
+in the section "Developing applications for FreeCAD"
+
 ### References
 
 * Setting up your own docker image: https://docs.docker.com/engine/tutorials/dockerimages/
