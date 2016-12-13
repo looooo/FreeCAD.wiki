@@ -26,7 +26,8 @@ If it does not work for you, please let us know.
 ### References
 
 * Setting up your own docker image: https://docs.docker.com/engine/tutorials/dockerimages/
-* Modify your fenics docker image: ...
-* Using X11 within a docker image: ...
-* Preventing segfault within docker by starting FreeCAD: ...
+* Modify your fenics docker image: http://fenics-containers.readthedocs.io/en/latest/work_flows.html#create-a-custom-image-for-my-project
+* Using X11 within a docker image: http://fenics-containers.readthedocs.io/en/latest/work_flows.html#use-graphical-applications-on-linux-hosts
+* Setting the right graphics cards permissions: https://forums.freebsd.org/threads/48345/
+* Preventing segfault within docker by starting FreeCAD (i.e. let Qt work together with X11 forwarding in docker): http://stackoverflow.com/questions/24095968/docker-for-gui-based-environments#27162721
 
