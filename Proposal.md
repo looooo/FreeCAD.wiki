@@ -1,0 +1,1 @@
+See https://github.com/looooo/FreeCAD/blob/genericSolver/data/proposals/generic_fem_solver_proposal.md
