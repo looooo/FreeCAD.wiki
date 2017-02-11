@@ -43,6 +43,7 @@ RUN apt-get -qq update && \
     apt-get -y install libsimage-dev checkinstall python-pivy python-qt4 doxygen && \
     apt-get -y install libspnav-dev && \
     apt-get -y install python-scipy
+RUN apt-get -y install gmsh netgen tetgen calculix-ccx calculix-ccx-doc calculix-ccx-test
 RUN apt-get -y install vtk6 libvtk6-dev libmed-dev libmedc-dev x11-apps mesa-utils && \
     apt-get clean && \
     ln -s /usr/bin/vtk6 /usr/bin/vtk && \
