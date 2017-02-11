@@ -93,6 +93,17 @@ in the section "Developing applications for FreeCAD"
 
 Congratulations. Now you should be able to contribute to the genericSolver project.
 
+### Using the same container later again
+
+Every time you run the run script from above, docker starts a new container. 
+But this is not necessary in general: If you have the fenicsproject script installed, then just
+perform a `docker ps -a` to list all containers with their appropriate names:
+```
+CONTAINER ID        IMAGE                                  COMMAND                  CREATED             STATUS                       PORTS               NAMES
+840753c99111        acc1c5fc9bd1                           "/sbin/my_init --q..."   14 hours ago        Exited (127) 2 seconds ago                       dazzling_beaver
+```
+In this case the container `840753c99111` from image `acc1c5fc9bd1` has the name `dazzling_beaver` and can be used by `fenicsproject start dazzling_beaver`.
+
 ### References
 
 * Setting up your own docker image: https://docs.docker.com/engine/tutorials/dockerimages/
